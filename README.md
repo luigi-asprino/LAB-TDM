@@ -88,7 +88,7 @@ Analisi dei segnali audio nel dominio della frequenza e nel piano tempo-frequenz
 
 **Collegamento con la teoria:** filtraggio e qualità audio (modulo 3).
 
-[Apri il notebook](008/008.ipynb)
+[Apri il notebook](008/008.ipynb) · [Slide introduttive](https://docs.google.com/presentation/d/1WgXxoEuubT_XtJio05W7IvBmqHlUV6NeHbw1Seb18Mc/edit?usp=sharing)
 
 ### Lezione 9 — Compressione audio percettiva: dal PCM al MP3
 
